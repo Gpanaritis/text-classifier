@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+*.env
+.env.*
+
+# Claude Code settings (may contain API keys)
+.claude/settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+.next/
+out/
+.nuxt/
+dist/
+
+# Large binary / data files
+*.pdf
+*.zip
+
+# Docker
+*.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+.claude/skills/product-design/SKILL.md
+.claude/settings.local.json
+.claude/settings.local.json
